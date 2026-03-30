@@ -131,3 +131,8 @@ MCP Server for the Aiwen IP Location API
 - 获取 IP 风险画像的应用
 - 获取 IP 真假人信息的应用
 - 获取 IP 行业信息的应用
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/ipfred-aiwen-mcp-server-geoip).
+
